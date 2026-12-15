@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Punch list, re-inspection and handover sign-off app for builders and contractors &middot; Open MSME</title>
+<meta name="description" content="Free offline Android app for builders, PMCs and interior contractors: pin snags on a floor plan, assign them to a trade, re-inspect, and capture a handover sign-off. Append-only and hash-chained. All data stays on the device.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Punch list, re-inspection and handover sign-off app for builders and contractors">
+<meta property="og:description" content="Pin a snag, assign it, re-inspect it, close it or reopen it &mdash; with every step kept. The closure report says which areas were actually inspected, and never calls a handover complete while anything is unverified.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">snagpin</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Construction &amp; contracting &middot; India + Philippines</div>
+      <h1>Punch list, re-inspection and handover sign-off</h1>
+      <p class="lede">Walk the unit, tap the floor plan where the defect is, say what is wrong and who it belongs to. Track it through fixed, re-inspected and closed &mdash; with every step kept, including the re-inspections that failed. At the end, produce a closure report that states which areas were actually inspected and refuses to call the handover complete while anything is unverified.</p>
+      <div class="who">
+        <span class="pill">Builders, project management consultants and interior contractors</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">Append-only register</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>A handover sign-off is the most consequential piece of paper on a small job: it releases the final payment and it starts the defect-liability clock. Most of the time it is a photocopied walkthrough sheet with ticks on it, and a month later nobody can say which rooms were actually walked, which snags were re-inspected, and which were simply marked done by the trade that caused them.</p>
+        <p>SnagPin keeps that record properly. You add the areas the walkthrough covers, attach a floor plan or a photograph to each one, and pin snags to a point on it. Each snag gets assigned to a trade, marked fixed, re-inspected, and then closed &mdash; or reopened later when it comes back. The whole sequence stays. A snag that was closed, reopened and closed again reads exactly that way, because there is no edit path and no delete path anywhere in the app.</p>
+        <p>When it is time to hand over, the app produces a closure report: an A4-ready document with the inspection coverage, every outstanding item, every snag&rsquo;s full trail, the defect-liability terms you entered off your contract, and the client&rsquo;s sign-off.</p>
+
+        <h2>Who it&rsquo;s for</h2>
+        <p>Small builders, interior and fit-out contractors, and project management consultants handing over flats, villas, offices and shops &mdash; in India and the Philippines. People who run a snag list on paper or in a group chat today, and who lose a week of final payment every time a client says &ldquo;you never showed me that was fixed&rdquo;.</p>
+
+        <h2>The two claims it refuses to mix up</h2>
+        <p>&ldquo;No snags were recorded in this area&rdquo; and &ldquo;this area was inspected and nothing was found&rdquo; are completely different statements, and software that prints the first as if it were the second certifies rooms nobody ever entered.</p>
+        <p>So inspection coverage is a separate record from a snag. Recording an inspection says somebody walked an area and looked at it. Raising a snag says a defect was found. An area with no recorded inspection is printed on the closure report as <strong>NOT INSPECTED</strong> &mdash; whether or not snags were raised in it &mdash; with the sentence &ldquo;this report makes no claim about its condition&rdquo;. An area that has been walked and has nothing against it gets the second statement, and only then.</p>
+
+        <h2>Fixed is not closed</h2>
+        <p>When a trade says it is done, that is a claim, not a verified fix. The app records it as <em>fixed, awaiting re-inspection</em> and keeps it there until somebody records a re-inspection with a pass or a fail. Until then the closure report lists it as outstanding and the handover status cannot read as complete. There is no state in this app that means &ldquo;complete with items outstanding&rdquo;: a signed handover with anything unverified prints as <strong>SIGNED WITH ITEMS OUTSTANDING</strong> and lists every one of them.</p>
+
+        <h2>What a signature on a tablet actually shows</h2>
+        <p>A signature drawn in the app shows that <strong>somebody drew it on this device at the recorded time</strong>. It does not check who they are. The app has no way to confirm the signer is the person named, that they had authority to sign, or that they read what they signed &mdash; the name, role and time beside the signature are what the person operating the device typed in.</p>
+        <p>That sentence is on the screen while the client signs, on the closure report under their signature, in the README, and here. The app never describes a captured signature as verified, authenticated or binding in law, because it is none of those things. If identity matters on your job, keep whatever the contract requires alongside it: a wet-ink copy, photo identification, or a witness.</p>
+
+        <h2>Defect liability comes from your contract</h2>
+        <p>The defect-liability period, and the date it runs from, are terms of the contract for the job. They are not set by statute in India or the Philippines, and they vary from a villa fit-out to a tower. So the app ships <strong>no default and suggests none</strong>: you type what your contract says, name the clause, and tick that you read it there. Until you do, every report the app produces is stamped <strong>DRAFT</strong> and sign-off is refused outright. The app will show you where the period you entered would end; that is arithmetic on your own figures, not advice.</p>
+
+        <h2>Why the register is hash-chained</h2>
+        <p>Every record &mdash; each snag transition, each inspection, each sign-off &mdash; carries a sha256 hash of the record before it together with its own contents. A verify operation re-walks the whole chain and names the first record that no longer matches, so a record cannot be changed or removed after the fact without it showing.</p>
+        <p>What the chain does <em>not</em> show is said just as plainly: it does not prove who wrote a record, that a date somebody typed is true, that a photograph shows what it claims, or that the work was done. Anyone who replaces the whole store can write a fresh chain over it; what they cannot do is quietly edit one record and leave the rest standing. The canonical form carries a version tag, so adding a field in a future release will not make every register already on a device verify as broken.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect an Android phone or tablet, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/sreenivas-sadhu-prabhakara/snagpin-punch-list-handover-sign-off.git
+cd snagpin-punch-list-handover-sign-off
+
+flutter pub get
+flutter run                 # on a connected device or emulator
+
+flutter test                # the chain, the snag states, coverage, the report
+flutter analyze
+
+flutter build apk --release</code></pre>
+        <p>No web build is published, deliberately: Flutter web fetches its renderer and a font fallback from Google&rsquo;s CDN by default, and this app has no business making a network request of any kind. The page you are reading is plain HTML and CSS served from this repository, with no external font, script or stylesheet.</p>
+
+        <h2>What it stores</h2>
+        <p>One JSON document on the device holding the register and the job details, plus a private folder holding the plans and photographs you attach. Nothing else, nowhere else.</p>
+        <p>There is no account, no server, no sync and no analytics, and the app makes no network calls at all. Floor plans and snag photographs show people&rsquo;s homes, so the images are copied into the app&rsquo;s own private folder rather than left in a shared cache, and each one is named after a hash of its own bytes &mdash; the filename carries no project name, client name, unit number or date. The closure report file is called <code>snagpin-closure-report.html</code> for the same reason.</p>
+        <p><strong>Who can read it:</strong> anyone who can unlock the device, and anyone who can read an unencrypted backup of it. That is the whole list. Sharing the closure report hands a file to an app you choose, on your own device.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat">
+          <h3>Pin it where it is</h3>
+          <p>Attach a floor plan or a photograph to an area and tap it to place a snag. Pins are stored as integer coordinates, so they stay put at any screen size.</p>
+        </div>
+        <div class="feat">
+          <h3>Append-only trail</h3>
+          <p>Raised, assigned, fixed, re-inspected, closed, reopened &mdash; every transition kept, with no edit, delete or back-date path in the app at all.</p>
+        </div>
+        <div class="feat">
+          <h3>Failed re-inspections stay</h3>
+          <p>A fix that did not hold is part of the evidence. Three failed re-inspections read as three failed re-inspections, not as one eventual close.</p>
+        </div>
+        <div class="feat">
+          <h3>Coverage, not just counts</h3>
+          <p>Inspections are their own record. The closure report states, area by area, which were actually walked and which nobody has been into.</p>
+        </div>
+        <div class="feat">
+          <h3>Two kinds of date</h3>
+          <p>The time a record was written comes from the device clock and cannot be changed. Any date a person asserts is a separate, labelled field.</p>
+        </div>
+        <div class="feat">
+          <h3>Honest sign-off</h3>
+          <p>The signer&rsquo;s name, role and the device time are captured beside the drawing, with a plain statement of what it does and does not show.</p>
+        </div>
+        <div class="feat">
+          <h3>Verify the register</h3>
+          <p>Re-walks the chain and names the record where it breaks, with an explicit account of what the chain cannot catch.</p>
+        </div>
+        <div class="feat">
+          <h3>A document, not a screen</h3>
+          <p>The closure report goes out as one self-contained HTML file laid out for A4: open it in any browser and print it or save it as PDF.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> It is <strong>not a verification of anybody&rsquo;s identity</strong>. A captured signature shows only that someone drew it on that device at that time. It is not a digital signature in any legal sense, there is no certificate behind it, and the app never claims otherwise.</p>
+        <p>It does <strong>not make anyone compliant, certified or cleared</strong>. It records what the people on site recorded. An area with no inspection against it is reported as not inspected; an area with an inspection is reported as inspected by whoever typed their name in. The app cannot tell whether that walkthrough really happened, how carefully, or whether the photograph attached to a snag is of the right room.</p>
+        <p>It states <strong>no defect-liability period, retention-release rule or handover requirement of its own</strong>. Those come from your contract. The app holds the figures you enter, names the clause you cite, and refuses to issue anything but a draft until you confirm you read them there.</p>
+        <p>There is <strong>no cloud sync, no backend and no multi-device sharing</strong>. The register lives on one device, so two people cannot keep it at once and there is <strong>no automatic backup</strong> &mdash; if the device is lost, wiped or reset, the register goes with it. Share the closure report regularly; that is the only copy you will have.</p>
+        <p>There is deliberately <strong>no &ldquo;clear everything&rdquo; button</strong>. This register is the evidence in a defect dispute, and an app that can erase it in one tap is an app that eventually will. Remove the app, or the device backup, if the data has to go.</p>
+        <p>Daily progress evidence &mdash; what was done on site on which day &mdash; is a different record, kept by the sibling tool <a href="https://sreenivas-sadhu-prabhakara.github.io/dprsnap-daily-progress-report/">DPRSnap</a>. SnagPin covers snags, re-inspection and handover sign-off, and does not duplicate it.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME &middot; open-source tool for MSMEs in India &amp; the Philippines &middot; MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>

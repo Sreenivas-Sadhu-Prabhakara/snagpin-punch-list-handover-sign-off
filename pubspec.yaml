@@ -1,0 +1,27 @@
+name: snagpin
+description: "Punch list, re-inspection and handover sign-off for builders, PMCs and interior contractors. Append-only, hash-chained, on-device."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Each of these does something the app cannot do itself; see the README.
+  crypto: ^3.0.6            # sha256 for the append-only record chain
+  shared_preferences: ^2.5.6 # the one local store
+  image_picker: ^1.2.1      # pick a floor plan or snag photo from the device
+  path_provider: ^2.1.5     # the app's own private folder for those images
+  share_plus: ^13.3.1       # hand the closure report to the user's own apps
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
